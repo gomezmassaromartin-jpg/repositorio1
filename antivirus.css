@@ -1,0 +1,40 @@
+
+h1{
+    color:brown;
+}
+h2{
+    color:green;
+}
+h3{
+    color:green;
+}
+h4{
+    color:green;
+
+}
+body {
+  background-color:antiquewhite;
+}
+header {
+    color: blue;
+}
+footer {
+    color: red;
+}
+section {
+    background-color: violet;
+}
+p {
+    color: green;
+}
+#parrafo-especial {
+    color: orange;
+}
+.seccion-diferente {
+    background-color: yellow;
+}
+
+
+
+
+
